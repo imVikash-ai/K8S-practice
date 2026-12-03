@@ -1,0 +1,18 @@
+key: value
+name: vikash
+
+courses:
+  - Devops
+  - AWS
+  - Python
+
+
+info: 
+  name: vikash
+  age: 25
+  Job: 
+    - Software Engineer
+    - DevOps Enginner
+    - Cloud Engineer
+
+  
