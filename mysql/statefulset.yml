@@ -24,7 +24,7 @@ spec:
         - name: MYSQL_DATABASE
           valueFrom:
             configMapKeyRef:
-              name: mysql-config
+              name: mysql-configmap
               key: MYSQL_DATABASE
         ports:
         - containerPort: 3306
