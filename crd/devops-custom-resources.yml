@@ -1,0 +1,8 @@
+kind: DevOpsBatch
+apiVersion: devops.example.com/v1
+metadata:
+  name: example-devopsbatch
+spec:
+  batchName: Devops zero to hero
+  mode: automatic
+  duration: 2 weeks
