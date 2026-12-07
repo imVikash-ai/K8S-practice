@@ -2,7 +2,6 @@ kind: Pod
 apiVersion: v1
 metadata:
   name: init-test
-  namespace: init-container
 
 spec:
   initContainers:
