@@ -4,6 +4,9 @@ metadata:
   name: sidecar-test    
 
 spec:
+  volumes:
+  - name: log-volume
+    emptyDir: {}
   containers:
   - name: main-container  # produce logs
     image: busybox:latest
