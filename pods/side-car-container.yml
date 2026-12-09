@@ -1,0 +1,21 @@
+kind: Pod 
+apiVersion: v1
+metadata:
+  name: sidecar-test    
+
+spec:
+  containers:
+  - name: main-container  # produce logs
+    image: busybox:latest
+    command: ['sh','-c',"while true; do echo 'Hello Dosto' >> /var/log/app.log; sleep 5;done"
+    ]
+    volumeMounts:
+    - name: log-volume
+      mountPath: /var/log
+     
+  - name: sidecar-container   # display logs
+    image: busybox:latest
+    command: ['sh','-c',"tail -f /var/log/app.log"]
+    volumeMounts:
+    - name: log-volume
+      mountPath: /var/log
